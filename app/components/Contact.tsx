@@ -1,5 +1,6 @@
 import { Mail } from "lucide-react";
 import { FaLinkedinIn } from "react-icons/fa6";
+import { SiGithub } from "react-icons/si";
 
 export default function Contact() {
   return (
@@ -103,6 +104,37 @@ export default function Contact() {
           >
             <FaLinkedinIn className="mr-2 inline h-4 w-4" aria-hidden="true" />
             LinkedIn
+          </a>
+
+          <a
+            href="https://github.com/CodeAdventurerr"
+            target="_blank"
+            rel="noreferrer"
+            className="
+            rounded-full
+            border
+            border-zinc-300
+            px-6
+            py-3
+            text-sm
+            font-medium
+            text-zinc-900
+            transition-all
+            hover:scale-105
+            hover:bg-zinc-100
+
+            dark:border-zinc-700
+            dark:text-white
+            dark:hover:bg-zinc-900
+
+            focus-visible:outline-2
+            focus-visible:outline-offset-2
+            focus-visible:outline-zinc-900
+            dark:focus-visible:outline-white
+            "
+          >
+            <SiGithub className="mr-2 inline h-4 w-4" aria-hidden="true" />
+            Visit GitHub
           </a>
         </div>
       </div>

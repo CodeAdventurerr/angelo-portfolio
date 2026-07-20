@@ -1,4 +1,3 @@
-import Github from "./Github";
 const skillGroups = [
   {
     title: "Languages",
@@ -93,7 +92,6 @@ export default function Skills() {
         </div>
 
         <div>
-          <Github />
         </div>
 
 
