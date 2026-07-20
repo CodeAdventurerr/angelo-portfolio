@@ -50,8 +50,7 @@ export default function NavLinks({
           py-3
           text-xs
           font-medium
-          uppercase
-          tracking-widest
+          tracking-wide
 
           text-zinc-900
           dark:text-neutral-400

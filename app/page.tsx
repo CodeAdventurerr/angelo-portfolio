@@ -2,6 +2,7 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import SideQuest from "./components/SideQuest";
 import Contact from "./components/Contact";
 import AnimatedSection from "./components/AnimatedSection";
 
@@ -33,6 +34,10 @@ export default function Home() {
 
       <AnimatedSection>
         <Skills />
+      </AnimatedSection>
+
+      <AnimatedSection>
+        <SideQuest />
       </AnimatedSection>
 
       <AnimatedSection>
