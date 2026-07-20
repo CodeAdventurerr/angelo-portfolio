@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Angelo Lantican — Developer Portfolio
 
-## Getting Started
+A responsive developer portfolio presenting my engineering experience, technical skills, and selected software projects. The site is designed to give recruiters, collaborators, and potential clients a clear view of what I build and how I work.
 
-First, run the development server:
+## Highlights
+
+- Professional sections for my background, skills, projects, and contact details
+- Responsive navigation with a dedicated mobile menu
+- Accessible project-card grid with source-code and demo states
+- Light and dark themes
+- Reduced motion and lighter visual effects on mobile devices
+- Optimized images and responsive layouts for modern browsers
+
+## Featured Projects
+
+- **AI Proctored Examination System** — Remote assessment platform with face tracking and behavior monitoring
+- **BG Eraser** — Local-first desktop background-removal tool using multiple segmentation models
+- **Roblox Wave Defense RPG** — Multiplayer survival RPG with modular combat, enemy, and progression systems
+
+## Technology Stack
+
+- **Framework:** Next.js 16, React 19
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4
+- **Motion:** Motion and Framer Motion
+- **UI:** Lucide React and React Icons
+- **Quality:** ESLint and TypeScript
+
+## Run Locally
+
+Requirements: Node.js and npm.
 
 ```bash
+git clone https://github.com/CodeAdventurerr/angelo-portfolio.git
+cd angelo-portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality Checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/                  Next.js application and portfolio sections
+components/           Shared interface components
+lib/                  Shared utilities
+public/               Profile image and project media
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [GitHub](https://github.com/CodeAdventurerr)
+- [LinkedIn](https://www.linkedin.com/in/angelo-lantican-312110334)
