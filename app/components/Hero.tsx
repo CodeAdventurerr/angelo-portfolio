@@ -79,7 +79,7 @@ export default function Hero() {
                 md:text-2xl
               "
             >
-              Software Developer · AI &amp; Cloud Systems
+              Computer Science Student &middot; Aspiring Software Developer
             </h2>
 
             <p
@@ -92,9 +92,9 @@ export default function Hero() {
                 dark:text-zinc-400
               "
             >
-              I design and build reliable web applications, AI-powered tools,
-              and cloud-ready systems with a focus on clear architecture,
-              practical automation, and maintainable code.
+              I build web applications, AI-powered tools, and cloud-focused
+              projects while developing strong foundations in software design,
+              practical problem-solving, and maintainable code.
             </p>
 
             <div className="mt-10 flex flex-wrap justify-center gap-4 lg:justify-start">

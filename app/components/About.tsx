@@ -32,10 +32,10 @@ export default function About() {
           leading-relaxed
           "
         >
-          I&apos;m a software developer focused on turning complex requirements into
-          dependable, user-centered products. My work spans full-stack web
-          development, applied AI, and cloud engineering, with an emphasis on
-          thoughtful system design, performance, and continuous improvement.
+          I&apos;m a computer science student developing practical experience in
+          full-stack web development, applied AI, and cloud systems. I enjoy
+          turning ideas into dependable, user-centered projects while improving
+          my approach to system design, performance, and maintainable code.
         </p>
 
       </div>
