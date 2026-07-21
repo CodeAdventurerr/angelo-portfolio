@@ -4,6 +4,7 @@ import { SiGithub } from "react-icons/si";
 
 type Project = {
   title: string;
+  status?: string;
   preview: string;
   description: string;
   tech: string[];
@@ -24,22 +25,30 @@ const projects: Project[] = [
       "Firebase",
     ],
     githubUrl: "https://github.com/CodeAdventurerr/Proctored-Exam",
-    liveUrl: null,
+    liveUrl: "https://codeadventurerr.github.io/Proctored-Exam/",
   },
   {
-    title: "BG Eraser — AI Background Removal",
+    title: "BG Remover",
     preview: "/projects/bg-eraser.gif",
     description:
-      "A local-first desktop tool for removing and replacing image backgrounds with multiple segmentation models and image-processing controls.",
-    tech: ["Python", "CustomTkinter", "rembg", "U²-Net", "MODNet", "OpenCV"],
+      "A privacy-first browser tool that removes image backgrounds on-device with high-precision alpha matting, export presets, and adjustable shadows.",
+    tech: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "IMG.LY",
+      "ISNet",
+      "WebGPU / WASM",
+    ],
     githubUrl: "https://github.com/CodeAdventurerr/BG_Remover",
-    liveUrl: null,
+    liveUrl: "https://codeadventurerr.github.io/BG_Remover/",
   },
   {
     title: "Roblox Wave Defense RPG",
+    status: "In development",
     preview: "/projects/roblox-wave-defense.gif",
     description:
-      "A multiplayer survival RPG built around modular enemy behavior, combat systems, progression, and maintainable game architecture.",
+      "An in-development multiplayer survival RPG inspired by Megabonk and tower-defense games, combining fast-paced wave survival with strategic defenses, progression, and modular enemy behavior.",
     tech: ["Roblox Studio", "Luau", "Rojo", "Git"],
     githubUrl: "https://github.com/CodeAdventurerr/wave-defense-rpg",
     liveUrl: null,
@@ -67,9 +76,16 @@ export default function ProjectGrid() {
           </div>
 
           <div className="flex flex-1 flex-col p-6">
-            <h3 className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-white">
-              {project.title}
-            </h3>
+            <div className="flex flex-wrap items-center gap-3">
+              <h3 className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-white">
+                {project.title}
+              </h3>
+              {project.status ? (
+                <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-800 dark:bg-amber-950/50 dark:text-amber-300">
+                  {project.status}
+                </span>
+              ) : null}
+            </div>
 
             <p className="mt-3 flex-1 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
               {project.description}

@@ -25,10 +25,6 @@ export default function Home() {
       </AnimatedSection>
 
       <AnimatedSection>
-        <About />
-      </AnimatedSection>
-
-      <AnimatedSection>
         <Projects />
       </AnimatedSection>
 
@@ -38,6 +34,10 @@ export default function Home() {
 
       <AnimatedSection>
         <SideQuest />
+      </AnimatedSection>
+
+      <AnimatedSection>
+        <About />
       </AnimatedSection>
 
       <AnimatedSection>
