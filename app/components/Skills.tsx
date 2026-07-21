@@ -4,16 +4,16 @@ const skillGroups = [
     skills: ["Python", "TypeScript", "JavaScript", "SQL", "HTML", "CSS", "Luau"],
   },
   {
-    title: "Web & UI",
-    skills: ["React", "Next.js", "Tailwind CSS", "Responsive Design"],
+    title: "Frameworks",
+    skills: ["React", "Next.js", "Tailwind CSS", "OpenCV"],
   },
   {
-    title: "Data & Cloud",
-    skills: ["Firebase", "MySQL", "Docker", "AWS", "Azure"],
+    title: "Tools",
+    skills: ["Git", "GitHub", "Docker", "Rojo", "VS Code"],
   },
   {
-    title: "Engineering Tools",
-    skills: ["Git", "GitHub", "Rojo", "VS Code", "OpenCV"],
+    title: "Cloud & Databases",
+    skills: ["Firebase", "MySQL", "AWS", "Azure"],
   },
 ];
 
@@ -60,8 +60,8 @@ export default function Skills() {
             dark:text-zinc-400
             "
           >
-            Technologies and tools I use to build applications,
-            software projects, and explore new technologies.
+            The languages, frameworks, tools, and platforms I use to build
+            reliable software and explore new ideas.
           </p>
 
         </div>
